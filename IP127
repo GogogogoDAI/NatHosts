@@ -2,7 +2,7 @@
 ||ghcr.io^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
 #||github.com^$important,dnsrewrite=NOERROR;A;20.27.177.113
 #||github.com^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||github.com^$dnstype=AAAA|HTTPS,dnsrewrite=NOERROR
+#||github.com^$dnstype=AAAA|HTTPS,dnsrewrite=NOERROR
 ||githubassets.com^$dnstype=AAAA|HTTPS,dnsrewrite=NOERROR
 #||githubusercontent.com^$important,dnsrewrite=NOERROR;A;185.199.108.133
 #||githubusercontent.com^$important,dnsrewrite=NOERROR;A;185.199.109.133
