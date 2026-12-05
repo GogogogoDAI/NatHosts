@@ -59,7 +59,7 @@
 ||blogspot.hk^$client=10.10.0.0/24|Pixel,dnsrewrite=NOERROR;A;10.10.0.10
 ||gmodules.com^$client=10.10.0.0/24|Pixel,dnsrewrite=NOERROR;A;10.10.0.10
 ||googleweblight.com^$client=10.10.0.0/24|Pixel,dnsrewrite=NOERROR;A;10.10.0.10
-||googlezip.net^$client=10.10.0.0/24|Pixel,dnsrewrite=NOERROR;A;10.10.0.10
+#||googlezip.net^$client=10.10.0.0/24|Pixel,dnsrewrite=NOERROR;A;10.10.0.10
 ||youtu.be^$client=10.10.0.0/24|Pixel,dnsrewrite=NOERROR;A;10.10.0.10
 ||youtube-nocookie.com^$client=10.10.0.0/24|Pixel,dnsrewrite=NOERROR;A;10.10.0.10
 ||ytimg.com^$client=10.10.0.0/24|Pixel,dnsrewrite=NOERROR;A;10.10.0.10
