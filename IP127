@@ -1,24 +1,20 @@
 ##github_00##
 ||ghcr.io^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-#||github.com^$important,dnsrewrite=NOERROR;A;20.27.177.113
-#||github.com^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
+|github.com^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
 #||github.com^$dnstype=AAAA|HTTPS,dnsrewrite=NOERROR
 ||githubassets.com^$dnstype=AAAA|HTTPS,dnsrewrite=NOERROR
-#||githubusercontent.com^$important,dnsrewrite=NOERROR;A;185.199.108.133
-#||githubusercontent.com^$important,dnsrewrite=NOERROR;A;185.199.109.133
-||githubusercontent.com^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
 ||githubusercontent.com^$dnstype=AAAA|HTTPS,dnsrewrite=NOERROR
 ||amazonaws.com^$dnstype=AAAA|HTTPS,dnsrewrite=NOERROR
 ##github_01##
 ||home-assistant.io^$dnstype=AAAA|HTTPS,dnsrewrite=NOERROR
 ||docker.io^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
 ##google_00##
+@@||*mtalk.google.com^$dnsrewrite
 ||gvt2.com^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
 ||google.*^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
 ||gvt3.com^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
 ||googleapis.com$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
 ||gvt1.com^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-@@||*mtalk.google.com^$dnstype=A
 @@||storage.googleapis.com^
 @@||dl.google.com^$dnstype=A
 @@||www.googleadservices.com^$dnstype=A
@@ -63,6 +59,8 @@
 ||blogspot.hk^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
 ||gmodules.com^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
 ||googleweblight.com^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
+|ota-cache3.googlezip.net^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
+|ota.googlezip.net^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
 ||googlezip.net^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
 ||youtu.be^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
 ||youtube-nocookie.com^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
@@ -278,10 +276,11 @@
 ||wuso.me^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
 ||poro.ws^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
 
-||themoviedb.org$client='10.10.0.21',dnsrewrite=NOERROR;A;127.10.0.0
-||omdbapi.com^$client='10.10.0.21',dnsrewrite=NOERROR;A;127.10.0.0
+||themoviedb.org$client='10.10.0.21',dnsrewrite=NOERROR;A;10.10.0.10
+||omdbapi.com^$client='10.10.0.21',dnsrewrite=NOERROR;A;10.10.0.10
 
-|p2p*.reolink.com^$dnsrewrite=NOERROR;47.107.230.127
+#|p2p*.reolink.com^$dnsrewrite=NOERROR;A;47.107.253.101
+|p2p*.reolink.com^$dnsrewrite=NOERROR;A;47.107.230.127
 ||cavelab.dev^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
 
 ||justuseapp.com^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
@@ -297,35 +296,3 @@
 
 ||flashboot.ru^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
 ||freedesktop.org^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||haijiao.com^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||hjpfe1.com^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||dbz4.cc^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||dbzhu.com^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||fyptt.to^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||pornlulu.com^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||xvideos.com^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||yimg.com^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||xchina.co^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||xchina.pics^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||redgifs.com^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||fikfap.com^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||wahas.com^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||t66y.com^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||sexinsex.net^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||eyny.com^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||pornhub.*^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||xchina.*^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||hjd2048.com^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||sex8.cc^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||kaizty.com^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||seselah.com^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||sslah.com^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||aiailah.com^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||thepornbest.org^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||xgroovy.com^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||kissjav.com^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||xpaja.net^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||jable.tv^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||sexyjapanesepussy.com^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||pictoa.com^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
-||hsex.icu^$client=~10.10.0.0/24|~Pixel,dnsrewrite=NOERROR;A;127.10.0.0
